@@ -25,8 +25,8 @@ namespace Ewidencja_Pojazdow
         {
             var nowy = new Pojazd
             (
-                nr_rej.Text,
                 marka.Text,
+                nr_rej.Text,
                 model.Text,
                 int.Parse(rok_produkcji.Text),
                 data_przegladu.Value,

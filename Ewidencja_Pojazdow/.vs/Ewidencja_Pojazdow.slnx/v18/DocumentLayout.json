@@ -1,0 +1,161 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Piotr\\source\\repos\\Ewidencja_Pojazdow\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DAF04B23-FB51-4CF9-A550-0B7ADA61CBDA}|Ewidencja_Pojazdow\\Ewidencja_Pojazdow.csproj|c:\\users\\piotr\\source\\repos\\ewidencja_pojazdow\\ewidencja_pojazdow\\pojazd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAF04B23-FB51-4CF9-A550-0B7ADA61CBDA}|Ewidencja_Pojazdow\\Ewidencja_Pojazdow.csproj|solutionrelative:ewidencja_pojazdow\\pojazd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAF04B23-FB51-4CF9-A550-0B7ADA61CBDA}|Ewidencja_Pojazdow\\Ewidencja_Pojazdow.csproj|c:\\users\\piotr\\source\\repos\\ewidencja_pojazdow\\ewidencja_pojazdow\\formraport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAF04B23-FB51-4CF9-A550-0B7ADA61CBDA}|Ewidencja_Pojazdow\\Ewidencja_Pojazdow.csproj|solutionrelative:ewidencja_pojazdow\\formraport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAF04B23-FB51-4CF9-A550-0B7ADA61CBDA}|Ewidencja_Pojazdow\\Ewidencja_Pojazdow.csproj|c:\\users\\piotr\\source\\repos\\ewidencja_pojazdow\\ewidencja_pojazdow\\pojazdy.rdlc||{46F6D2A1-5E86-4080-A799-01F3D0E23796}",
+      "RelativeMoniker": "D:0:0:{DAF04B23-FB51-4CF9-A550-0B7ADA61CBDA}|Ewidencja_Pojazdow\\Ewidencja_Pojazdow.csproj|solutionrelative:ewidencja_pojazdow\\pojazdy.rdlc||{46F6D2A1-5E86-4080-A799-01F3D0E23796}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAF04B23-FB51-4CF9-A550-0B7ADA61CBDA}|Ewidencja_Pojazdow\\Ewidencja_Pojazdow.csproj|c:\\users\\piotr\\source\\repos\\ewidencja_pojazdow\\ewidencja_pojazdow\\formraport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DAF04B23-FB51-4CF9-A550-0B7ADA61CBDA}|Ewidencja_Pojazdow\\Ewidencja_Pojazdow.csproj|solutionrelative:ewidencja_pojazdow\\formraport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAF04B23-FB51-4CF9-A550-0B7ADA61CBDA}|Ewidencja_Pojazdow\\Ewidencja_Pojazdow.csproj|c:\\users\\piotr\\source\\repos\\ewidencja_pojazdow\\ewidencja_pojazdow\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DAF04B23-FB51-4CF9-A550-0B7ADA61CBDA}|Ewidencja_Pojazdow\\Ewidencja_Pojazdow.csproj|solutionrelative:ewidencja_pojazdow\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAF04B23-FB51-4CF9-A550-0B7ADA61CBDA}|Ewidencja_Pojazdow\\Ewidencja_Pojazdow.csproj|c:\\users\\piotr\\source\\repos\\ewidencja_pojazdow\\ewidencja_pojazdow\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAF04B23-FB51-4CF9-A550-0B7ADA61CBDA}|Ewidencja_Pojazdow\\Ewidencja_Pojazdow.csproj|solutionrelative:ewidencja_pojazdow\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAF04B23-FB51-4CF9-A550-0B7ADA61CBDA}|Ewidencja_Pojazdow\\Ewidencja_Pojazdow.csproj|c:\\users\\piotr\\source\\repos\\ewidencja_pojazdow\\ewidencja_pojazdow\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAF04B23-FB51-4CF9-A550-0B7ADA61CBDA}|Ewidencja_Pojazdow\\Ewidencja_Pojazdow.csproj|solutionrelative:ewidencja_pojazdow\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAF04B23-FB51-4CF9-A550-0B7ADA61CBDA}|Ewidencja_Pojazdow\\Ewidencja_Pojazdow.csproj|c:\\users\\piotr\\source\\repos\\ewidencja_pojazdow\\ewidencja_pojazdow\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAF04B23-FB51-4CF9-A550-0B7ADA61CBDA}|Ewidencja_Pojazdow\\Ewidencja_Pojazdow.csproj|solutionrelative:ewidencja_pojazdow\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormRaport.cs",
+              "DocumentMoniker": "C:\\Users\\Piotr\\source\\repos\\Ewidencja_Pojazdow\\Ewidencja_Pojazdow\\FormRaport.cs",
+              "RelativeDocumentMoniker": "Ewidencja_Pojazdow\\FormRaport.cs",
+              "ToolTip": "C:\\Users\\Piotr\\source\\repos\\Ewidencja_Pojazdow\\Ewidencja_Pojazdow\\FormRaport.cs",
+              "RelativeToolTip": "Ewidencja_Pojazdow\\FormRaport.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAmwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T22:11:07.356Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Pojazdy.rdlc [Design]",
+              "DocumentMoniker": "C:\\Users\\Piotr\\source\\repos\\Ewidencja_Pojazdow\\Ewidencja_Pojazdow\\Pojazdy.rdlc",
+              "RelativeDocumentMoniker": "Ewidencja_Pojazdow\\Pojazdy.rdlc",
+              "ToolTip": "C:\\Users\\Piotr\\source\\repos\\Ewidencja_Pojazdow\\Ewidencja_Pojazdow\\Pojazdy.rdlc [Design]",
+              "RelativeToolTip": "Ewidencja_Pojazdow\\Pojazdy.rdlc [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001755|",
+              "WhenOpened": "2025-12-08T22:05:00.881Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FormRaport.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Piotr\\source\\repos\\Ewidencja_Pojazdow\\Ewidencja_Pojazdow\\FormRaport.cs",
+              "RelativeDocumentMoniker": "Ewidencja_Pojazdow\\FormRaport.cs",
+              "ToolTip": "C:\\Users\\Piotr\\source\\repos\\Ewidencja_Pojazdow\\Ewidencja_Pojazdow\\FormRaport.cs [Design]",
+              "RelativeToolTip": "Ewidencja_Pojazdow\\FormRaport.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T22:02:41.284Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Piotr\\source\\repos\\Ewidencja_Pojazdow\\Ewidencja_Pojazdow\\Program.cs",
+              "RelativeDocumentMoniker": "Ewidencja_Pojazdow\\Program.cs",
+              "ToolTip": "C:\\Users\\Piotr\\source\\repos\\Ewidencja_Pojazdow\\Ewidencja_Pojazdow\\Program.cs",
+              "RelativeToolTip": "Ewidencja_Pojazdow\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T21:58:44.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Piotr\\source\\repos\\Ewidencja_Pojazdow\\Ewidencja_Pojazdow\\Form1.cs",
+              "RelativeDocumentMoniker": "Ewidencja_Pojazdow\\Form1.cs",
+              "ToolTip": "C:\\Users\\Piotr\\source\\repos\\Ewidencja_Pojazdow\\Ewidencja_Pojazdow\\Form1.cs",
+              "RelativeToolTip": "Ewidencja_Pojazdow\\Form1.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAADwvw8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T21:58:14.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Piotr\\source\\repos\\Ewidencja_Pojazdow\\Ewidencja_Pojazdow\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Ewidencja_Pojazdow\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\Piotr\\source\\repos\\Ewidencja_Pojazdow\\Ewidencja_Pojazdow\\Form1.Designer.cs",
+              "RelativeToolTip": "Ewidencja_Pojazdow\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T21:57:12.468Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Piotr\\source\\repos\\Ewidencja_Pojazdow\\Ewidencja_Pojazdow\\Form1.cs",
+              "RelativeDocumentMoniker": "Ewidencja_Pojazdow\\Form1.cs",
+              "ToolTip": "C:\\Users\\Piotr\\source\\repos\\Ewidencja_Pojazdow\\Ewidencja_Pojazdow\\Form1.cs [Design]",
+              "RelativeToolTip": "Ewidencja_Pojazdow\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T21:56:53.81Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Pojazd.cs",
+              "DocumentMoniker": "C:\\Users\\Piotr\\source\\repos\\Ewidencja_Pojazdow\\Ewidencja_Pojazdow\\Pojazd.cs",
+              "RelativeDocumentMoniker": "Ewidencja_Pojazdow\\Pojazd.cs",
+              "ToolTip": "C:\\Users\\Piotr\\source\\repos\\Ewidencja_Pojazdow\\Ewidencja_Pojazdow\\Pojazd.cs",
+              "RelativeToolTip": "Ewidencja_Pojazdow\\Pojazd.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T21:57:54.804Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
