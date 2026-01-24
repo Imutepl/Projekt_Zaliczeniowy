@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="pl">
+
+<head>
+    <meta charset="utf-8">
+    <title>Ewidencja pojazdów</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-light">
+    <nav class="navbar navbar-dark bg-primary mb-4">
+        <div class="container">
+            <span class="navbar-brand mb-0 h1">Ewidencja pojazdów</span>
+        </div>
+    </nav>
+
+    <main class="container mb-5">
+        <div id="miejsceAlertu"></div>
+
+        <div class="d-flex justify-content-between align-items-center mb-3">
+            <h1 class="h3 mb-0">Lista pojazdów</h1>
+            <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#modalPojazd" id="przyciskDodajPojazd"> Dodaj pojazd </button>
+        </div>
+
+        <div class="table-responsive">
+            <table class="table table-striped align-middle" id="tabelaPojazdow">
+                <thead class="table-dark">
+                    <tr>
+                        <th>Marka</th>
+                        <th>Model</th>
+                        <th>Nr rejestracyjny</th>
+                        <th>Rok</th>
+                        <th>Data przeglądu</th>
+                        <th>Właściciel</th>
+                        <th>Akcje</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+    </main>
+
+    <div class="modal fade" id="modalPojazd">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <form class="needs-validation" novalidate id="formularzPojazdu">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="modalTytulPojazd">Dodaj pojazd</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+                    <div class="modal-body">
+                        <input type="hidden" id="indeksEdycji">
+
+                        <div class="mb-3">
+                            <label for="marka" class="form-label">Marka</label>
+                            <input type="text" class="form-control" id="marka" required>
+                            <div class="invalid-feedback">Podaj markę</div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="modelPojazdu" class="form-label">Model</label>
+                            <input type="text" class="form-control" id="modelPojazdu" required>
+                            <div class="invalid-feedback">Podaj model</div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="tablicaRejestracyjna" class="form-label">Numer rejestracyjny</label>
+                            <input type="text" class="form-control" id="tablicaRejestracyjna"
+                                pattern="^[A-Z]{1,3}[0-9A-Z]{3,5}$" required>
+                            <div class="invalid-feedback">
+                                Podaj prawidłowy numer rejestracyjny
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="rokProdukcji" class="form-label">Rok produkcji</label>
+                            <input type="number" class="form-control" id="rokProdukcji" min="1900" max="2099" required>
+                            <div class="invalid-feedback">
+                                Podaj poprawny rok (1900–2099)
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="dataPrzegladu" class="form-label">Data przeglądu</label>
+                            <input type="date" class="form-control" id="dataPrzegladu" required>
+                            <div class="invalid-feedback">
+                                Podaj datę przeglądu
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="wlasciciel" class="form-label">Właściciel</label>
+                            <input type="text" class="form-control" id="wlasciciel" required>
+                            <div class="invalid-feedback">
+                                Podaj imię i nazwisko
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Anuluj</button>
+                        <button type="submit" class="btn btn-primary">Zapisz</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modalUsunPojazd" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Usuń pojazd</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    Czy na pewno chcesz usunąć ten pojazd?
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Anuluj</button>
+                    <button type="button" class="btn btn-danger" id="przyciskPotwierdzUsuniecie">Usuń</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        let pojazdy = [];
+
+        const formularzPojazdu = document.getElementById('formularzPojazdu');
+        const modalUsunPojazd = new bootstrap.Modal(document.getElementById('modalUsunPojazd'));
+        const modalPojazdEl = document.getElementById('modalPojazd');
+        const modalPojazd = new bootstrap.Modal(modalPojazdEl);
+
+
+        const tabelaPojazdowTbody = document.querySelector('#tabelaPojazdow tbody');
+
+
+        function pokazAlert(tresc, typ = 'success') {
+            const miejsceAlertu = document.getElementById('miejsceAlertu');
+
+            const wrapper = document.createElement('div');
+            wrapper.innerHTML =
+                '<div class="alert alert-' + typ +
+                ' alert-dismissible fade show" role="alert">' +
+                tresc +
+                '<button type="button" class="btn-close" data-bs-dismiss="alert" ></button>' +
+                '</div>';
+            miejsceAlertu.innerHTML = '';
+            miejsceAlertu.append(wrapper);
+        }
+
+
+        function renderujTabele() {
+            tabelaPojazdowTbody.innerHTML = '';
+            pojazdy.forEach((p, indeks) => {
+                const tr = document.createElement('tr');
+
+                tr.innerHTML = `
+                    <td>${p.marka}</td>
+                    <td>${p.model}</td>
+                    <td>${p.tablica}</td>
+                    <td>${p.rok}</td>
+                    <td>${p.przeglad}</td>
+                    <td>${p.wlasciciel}</td>
+                    <td>
+                    <button class="btn btn-sm btn-primary me-2" data-akcja="edytuj" data-indeks="${indeks}">Edytuj</button>
+                    <button class="btn btn-sm btn-danger" data-akcja="usun" data-indeks="${indeks}">Usuń</button>
+                    </td>
+                `;
+                tabelaPojazdowTbody.appendChild(tr);
+            });
+        }
+
+
+        let indeksUsuniecia = null;
+
+        tabelaPojazdowTbody.addEventListener('click', function (e) {
+            const przycisk = e.target.closest('button[data-akcja]');
+            if (!przycisk) return;
+
+            const indeks = parseInt(przycisk.dataset.indeks, 10);
+
+
+            if (przycisk.dataset.akcja === 'edytuj') {
+                const p = pojazdy[indeks];
+                document.getElementById('indeksEdycji').value = indeks;
+                document.getElementById('marka').value = p.marka;
+                document.getElementById('modelPojazdu').value = p.model;
+                document.getElementById('tablicaRejestracyjna').value = p.tablica;
+                document.getElementById('rokProdukcji').value = p.rok;
+                document.getElementById('dataPrzegladu').value = p.przeglad;
+                document.getElementById('wlasciciel').value = p.wlasciciel;
+                document.getElementById('modalTytulPojazd').textContent = 'Edytuj pojazd';
+                formularzPojazdu.classList.remove('was-validated');
+                modalPojazd.show();
+            }
+
+
+            if (przycisk.dataset.akcja === 'usun') {
+                indeksUsuniecia = indeks;
+                modalUsunPojazd.show();
+            }
+        });
+
+
+
+        document.getElementById('przyciskPotwierdzUsuniecie').addEventListener('click', function () {
+            if (indeksUsuniecia !== null) {
+                pojazdy.splice(indeksUsuniecia, 1);
+                renderujTabele();
+                pokazAlert('Pojazd został usunięty.', 'warning');
+                indeksUsuniecia = null;
+                modalUsunPojazd.hide();
+            }
+        });
+
+
+        document.getElementById('przyciskDodajPojazd').addEventListener('click', function () {
+            document.getElementById('modalTytulPojazd').textContent = 'Dodaj pojazd';
+            formularzPojazdu.reset();
+
+            Array.from(formularzPojazdu.elements).forEach(el => {
+                el.classList.remove('is-valid', 'is-invalid');
+            });
+
+            document.getElementById('indeksEdycji').value = '';
+            formularzPojazdu.classList.remove('was-validated');
+        });
+
+
+
+        formularzPojazdu.addEventListener('submit', function (event) {
+            event.preventDefault();
+            event.stopPropagation();
+
+
+            const poleTablica = document.getElementById('tablicaRejestracyjna');
+
+            const wartoscTablicy = poleTablica.value.trim().toUpperCase();
+            poleTablica.value = wartoscTablicy;
+
+            const regexTablica = /^[A-Z]{1,3}[0-9A-Z]{3,5}$/;
+
+            if (!regexTablica.test(wartoscTablicy)) {
+
+                poleTablica.setCustomValidity('Niepoprawny format tablicy rejestracyjnej.');
+            } else {
+                poleTablica.setCustomValidity('');
+            }
+
+            if (!formularzPojazdu.checkValidity()) {
+                formularzPojazdu.classList.add('was-validated');
+                return;
+            }
+
+            const danePojazdu = {
+                marka: document.getElementById('marka').value.trim(),
+                model: document.getElementById('modelPojazdu').value.trim(),
+                tablica: wartoscTablicy,
+                rok: document.getElementById('rokProdukcji').value,
+                przeglad: document.getElementById('dataPrzegladu').value,
+                wlasciciel: document.getElementById('wlasciciel').value.trim()
+            };
+
+            const indeksEdycji = document.getElementById('indeksEdycji').value;
+
+            if (indeksEdycji === '') {
+                pojazdy.push(danePojazdu);
+                pokazAlert('Pojazd został dodany.', 'success');
+            } else {
+                pojazdy[parseInt(indeksEdycji, 10)] = danePojazdu;
+                pokazAlert('Dane pojazdu zostały zaktualizowane.', 'success');
+            }
+
+            renderujTabele();
+            modalPojazd.hide();
+        });
+
+        renderujTabele();
+    </script>
+</body>
+
+</html>
